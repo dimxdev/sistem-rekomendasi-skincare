@@ -6,6 +6,16 @@ Sistem rekomendasi skincare berbasis web menggunakan metode filtering berdasarka
 
 # 🛠️ Tech Stack
 
+## Tampilan
+
+<p align="center">
+  <img src="docs/screenshots/skincare-recommendation-1.webp" width="100%" alt="Skincare Recommendation System" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/skincare-recommendation-2.webp" width="49%" alt="Skincare Recommendation System" />
+  <img src="docs/screenshots/skincare-recommendation-3.webp" width="49%" alt="Skincare Recommendation System" />
+</p>
+
 ## 🎨 Frontend
 
 * ReactJS
